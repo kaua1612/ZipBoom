@@ -1,6 +1,8 @@
 import subprocess
 
-for i in range(1):
+a = 0
+for i in range(30):
     subprocess.Popen("explorer.exe")
+    a = i+1
 
-print("As 10 janelas foram solicitadas!")
+print(f"As {a} janelas foram solicitadas!")
